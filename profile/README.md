@@ -1,10 +1,15 @@
-# Wishted
 
-Wishted — сервис вишлистов и подарков. Создавай списки желаний, делись с друзьями, бронируй подарки в Telegram Mini App или на сайте.
+<img
+    src="https://github.com/user-attachments/assets/1bee2ff8-88a3-4087-b00c-d252334d7941"
+    alt="Initial Wordmark Logo"
+    style="max-width: 400px; height: auto;"
+  />
+
+Создайте список желаний и делитесь им с друзьями и близкими. Ваш список станет надёжным ориентиром при выборе подарка, который вам хочется получить.
 
 ---
 
-## 🚀 Наш продукт
+## Наш продукт
 
 **Сайт:** [wishted.com](https://wishted.com)
 
@@ -12,20 +17,3 @@ Wishted — сервис вишлистов и подарков. Создава�
 
 **Mini App:** доступен внутри Telegram-бота [@wishtedbot](https://t.me/wishted_bot)
 
-## Возможности
-
-- Создание вишлистов и подарков на любой повод
-- Парсер товаров с маркетплейсов по ссылке 
-- Бронирование подарков другими людьми
-- Telegram Mini App для быстрого доступа
-- Telegram-бот с inline-командами
-- Premium-подписка с расширенными лимитами и дополнительными возможностями
-
-## 🛠 Стек
-
-`Next.js 16` · `TypeScript` · `React 19` · `Prisma` · `PostgreSQL` · `Docker` 
-
-## 📬 Связь
-
-- Email: support@wishted.com
-- Telegram: [@wishtedbot](https://t.me/wishted_bot)
